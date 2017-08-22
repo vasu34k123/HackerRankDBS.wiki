@@ -56,7 +56,7 @@ Here you go:
 51.lowest-common-ancestor
 52.pointers-and-linked-lists<br>
 53.lazy-propagation<br>
-54.persistent-data-structures
+54.persistent-data-structures<br>
 55.sorting-long<br>
 56.quicksort<br>
 57.insertion-sort<br>
@@ -76,7 +76,7 @@ Here you go:
 71.prefix-sum<br>
 72.digit-dp
 73.disjoint-set<br>
-74.fast-exponentiation
+74.fast-exponentiation<br>
 75.matrix-exponentiation<br>
 76.bipartite-matching<br>
 77.manachers-algorithm<br>
